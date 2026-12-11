@@ -1,12 +1,10 @@
 class Solution {
     public boolean checkIfPangram(String s) {
-        int[] freq = new int[26];
+        int seen = 0;
         for(char c: s.toCharArray()){
-            freq[c-'a']++;
+            int ci = c - 'a';
+            seen = seen | (1<<ci);
         }
-        for(int x: freq){
-            if(x == 0)return false;
-        }
-        return true;
+        return seen == (1<<26)-1;
     }
 }
