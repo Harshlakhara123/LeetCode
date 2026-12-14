@@ -10,6 +10,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0041-first-missing-positive](https://github.com/Harshlakhara123/LeetCode/tree/main/0041-first-missing-positive/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/Harshlakhara123/LeetCode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0128-longest-consecutive-sequence](https://github.com/Harshlakhara123/LeetCode/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0307-range-sum-query-mutable](https://github.com/Harshlakhara123/LeetCode/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0496-next-greater-element-i](https://github.com/Harshlakhara123/LeetCode/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Harshlakhara123/LeetCode/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0735-asteroid-collision](https://github.com/Harshlakhara123/LeetCode/tree/main/0735-asteroid-collision/) | Medium |
@@ -182,8 +183,25 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0155-min-stack](https://github.com/Harshlakhara123/LeetCode/tree/main/0155-min-stack/) | Medium |
+| [0307-range-sum-query-mutable](https://github.com/Harshlakhara123/LeetCode/tree/main/0307-range-sum-query-mutable/) | Medium |
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Harshlakhara123/LeetCode/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0307-range-sum-query-mutable](https://github.com/Harshlakhara123/LeetCode/tree/main/0307-range-sum-query-mutable/) | Medium |
+## Binary Indexed Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0307-range-sum-query-mutable](https://github.com/Harshlakhara123/LeetCode/tree/main/0307-range-sum-query-mutable/) | Medium |
+## Segment Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0307-range-sum-query-mutable](https://github.com/Harshlakhara123/LeetCode/tree/main/0307-range-sum-query-mutable/) | Medium |
+## Sqrt Decomposition
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0307-range-sum-query-mutable](https://github.com/Harshlakhara123/LeetCode/tree/main/0307-range-sum-query-mutable/) | Medium |
 <!---LeetCode Topics End-->
