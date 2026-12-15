@@ -34,6 +34,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0649-dota2-senate](https://github.com/Harshlakhara123/LeetCode/tree/main/0649-dota2-senate/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harshlakhara123/LeetCode/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Harshlakhara123/LeetCode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/Harshlakhara123/LeetCode/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
@@ -148,6 +149,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0058-length-of-last-word](https://github.com/Harshlakhara123/LeetCode/tree/main/0058-length-of-last-word/) | Easy |
+| [0649-dota2-senate](https://github.com/Harshlakhara123/LeetCode/tree/main/0649-dota2-senate/) | Medium |
 | [0709-to-lower-case](https://github.com/Harshlakhara123/LeetCode/tree/main/0709-to-lower-case/) | Easy |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Harshlakhara123/LeetCode/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1108-defanging-an-ip-address](https://github.com/Harshlakhara123/LeetCode/tree/main/1108-defanging-an-ip-address/) | Easy |
@@ -220,6 +222,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Harshlakhara123/LeetCode/tree/main/0232-implement-queue-using-stacks/) | Easy |
+| [0649-dota2-senate](https://github.com/Harshlakhara123/LeetCode/tree/main/0649-dota2-senate/) | Medium |
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
