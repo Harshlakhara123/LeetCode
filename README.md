@@ -105,6 +105,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0145-binary-tree-postorder-traversal](https://github.com/Harshlakhara123/LeetCode/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Harshlakhara123/LeetCode/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Harshlakhara123/LeetCode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [0785-is-graph-bipartite](https://github.com/Harshlakhara123/LeetCode/tree/main/0785-is-graph-bipartite/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Harshlakhara123/LeetCode/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -225,6 +226,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Harshlakhara123/LeetCode/tree/main/0128-longest-consecutive-sequence/) | Medium |
+| [0785-is-graph-bipartite](https://github.com/Harshlakhara123/LeetCode/tree/main/0785-is-graph-bipartite/) | Medium |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -305,6 +307,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0104-maximum-depth-of-binary-tree](https://github.com/Harshlakhara123/LeetCode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0112-path-sum](https://github.com/Harshlakhara123/LeetCode/tree/main/0112-path-sum/) | Easy |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/Harshlakhara123/LeetCode/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [0785-is-graph-bipartite](https://github.com/Harshlakhara123/LeetCode/tree/main/0785-is-graph-bipartite/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -369,4 +372,16 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/Harshlakhara123/LeetCode/tree/main/0973-k-closest-points-to-origin/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0785-is-graph-bipartite](https://github.com/Harshlakhara123/LeetCode/tree/main/0785-is-graph-bipartite/) | Medium |
+## Graph Coloring
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0785-is-graph-bipartite](https://github.com/Harshlakhara123/LeetCode/tree/main/0785-is-graph-bipartite/) | Medium |
+## Bipartite Graph
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0785-is-graph-bipartite](https://github.com/Harshlakhara123/LeetCode/tree/main/0785-is-graph-bipartite/) | Medium |
 <!---LeetCode Topics End-->
