@@ -35,6 +35,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Harshlakhara123/LeetCode/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Harshlakhara123/LeetCode/tree/main/2091-removing-minimum-and-maximum-from-array/) | Medium |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/Harshlakhara123/LeetCode/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
+| [2179-count-good-triplets-in-an-array](https://github.com/Harshlakhara123/LeetCode/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
 | [2215-find-the-difference-of-two-arrays](https://github.com/Harshlakhara123/LeetCode/tree/main/2215-find-the-difference-of-two-arrays/) | Easy |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/Harshlakhara123/LeetCode/tree/main/2940-find-building-where-alice-and-bob-can-meet/) | Hard |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Harshlakhara123/LeetCode/tree/main/3005-count-elements-with-maximum-frequency/) | Easy |
@@ -289,15 +290,18 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0307-range-sum-query-mutable](https://github.com/Harshlakhara123/LeetCode/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/Harshlakhara123/LeetCode/tree/main/0347-top-k-frequent-elements/) | Medium |
 | [0973-k-closest-points-to-origin](https://github.com/Harshlakhara123/LeetCode/tree/main/0973-k-closest-points-to-origin/) | Medium |
+| [2179-count-good-triplets-in-an-array](https://github.com/Harshlakhara123/LeetCode/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
 ## Binary Indexed Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0307-range-sum-query-mutable](https://github.com/Harshlakhara123/LeetCode/tree/main/0307-range-sum-query-mutable/) | Medium |
+| [2179-count-good-triplets-in-an-array](https://github.com/Harshlakhara123/LeetCode/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/Harshlakhara123/LeetCode/tree/main/2940-find-building-where-alice-and-bob-can-meet/) | Hard |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0307-range-sum-query-mutable](https://github.com/Harshlakhara123/LeetCode/tree/main/0307-range-sum-query-mutable/) | Medium |
+| [2179-count-good-triplets-in-an-array](https://github.com/Harshlakhara123/LeetCode/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/Harshlakhara123/LeetCode/tree/main/2940-find-building-where-alice-and-bob-can-meet/) | Hard |
 ## Sqrt Decomposition
 | Problem Name | Difficulty |
@@ -307,6 +311,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0278-first-bad-version](https://github.com/Harshlakhara123/LeetCode/tree/main/0278-first-bad-version/) | Easy |
+| [2179-count-good-triplets-in-an-array](https://github.com/Harshlakhara123/LeetCode/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
 | [2940-find-building-where-alice-and-bob-can-meet](https://github.com/Harshlakhara123/LeetCode/tree/main/2940-find-building-where-alice-and-bob-can-meet/) | Hard |
 ## Interactive
 | Problem Name | Difficulty |
@@ -388,6 +393,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Harshlakhara123/LeetCode/tree/main/0023-merge-k-sorted-lists/) | Hard |
+| [2179-count-good-triplets-in-an-array](https://github.com/Harshlakhara123/LeetCode/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
 ## Tournament Sort
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -431,4 +437,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1049-last-stone-weight-ii](https://github.com/Harshlakhara123/LeetCode/tree/main/1049-last-stone-weight-ii/) | Medium |
+## Ordered Set
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2179-count-good-triplets-in-an-array](https://github.com/Harshlakhara123/LeetCode/tree/main/2179-count-good-triplets-in-an-array/) | Hard |
 <!---LeetCode Topics End-->
